@@ -16,7 +16,7 @@ I build small web projects and tools for troubleshooting, document QA, and music
 
 ## Tech stack
 
-![HTML, CSS, JavaScript, Python, Java, Git, GitHub, Vercel, and Zendesk](./stack-strip.png)
+![HTML, CSS, JavaScript, Python, Java, Git, GitHub, Vercel, and Zendesk](./tech-stack-hd.svg)
 
 ## Public code signal
 
